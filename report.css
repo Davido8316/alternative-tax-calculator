@@ -1,0 +1,50 @@
+/* Embedded in both the online preview and the standalone HTML attachment. */
+.actions{margin:0 auto 1.5rem;max-width:980px}
+.actions p{font-size:.92em}
+.actions summary{cursor:pointer;font-weight:600}
+.actions details{background:white;border:1px solid #d5dfe2;padding:.85rem}
+.actions td{white-space:normal}
+article{max-width:980px;margin:auto;color:#162f3c;font:16px/1.48 Arial,sans-serif}
+article p{margin:.65em 0;orphans:3;widows:3}
+.heading{border-bottom:2px solid #216361;padding-bottom:.8em}
+.eyebrow{font-size:.85em;color:#205d5b;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+.heading h1{font-size:1.75em;margin:.2em 0}
+.heading .platform{font-size:1.16em;margin:0}
+.identity,.evidence{overflow-wrap:anywhere}
+.heading .identity{margin:.35em 0 0}
+.result{display:flex;align-items:center;justify-content:space-between;gap:1em;font-weight:600;border-bottom:1px solid #8da7a6;padding:.6em 0}
+.result strong{font-size:1.55em;white-space:nowrap;color:#124c49}
+article h2{color:#174c4b;font-size:1.18em;margin:1.25em 0 .45em}
+article table{font-variant-numeric:tabular-nums;font-size:.88em}
+article th,article td{padding:.42em .36em}
+.balances td:first-child{white-space:normal}
+article .total th{border-top:1.5px solid #537774;border-bottom:1.5px solid #537774}
+article caption{font-size:.95em;color:#384c55;text-align:left;padding:.3em 0 .65em}
+article .break{margin-top:2em;padding-top:1em;border-top:1px solid #537774}
+article .formula,.reconciliation{border-left:3px solid #216361;padding:.4em .8em}
+article .formula{font-weight:bold;font-size:.94em}
+article .example,.reconciliation,.evidence{break-inside:avoid}
+article .example{margin-top:1em}
+article .sources{font-size:.88em}
+article small{font-size:.76em;display:block;color:#465860}
+@media screen and (max-width:600px){.result{display:block}article{font-size:15px}.actions button{display:block;width:100%;margin-bottom:.5em}}
+@page{
+    size:A4 portrait;
+    margin:17mm 15mm 18mm;
+    @bottom-center{content:"Seite " counter(page) " von " counter(pages);font:8pt Arial;color:#465860}
+}
+@media print{
+    .controls{display:none!important}
+    body,article{margin:0;padding:0;background:white;max-width:none;border:0;color:#111;font:10.5pt/1.37 Arial,sans-serif}
+    article .break{break-before:page;border:0;padding:0;margin:0}
+    article .break h2:first-of-type{margin-top:.7em}
+    .scroll{overflow:visible}
+    article .balances{font-size:9.5pt}
+    article .payouts,article .journal{font-size:8.6pt}
+    article th,article td{padding:1.1mm .65mm}
+    article th{border-bottom:1px solid #688080;vertical-align:bottom}
+    thead{display:table-header-group}
+    tr{break-inside:avoid}
+    tr:has(+tr.total){break-after:avoid}
+    article .eyebrow{margin-top:0}
+}
